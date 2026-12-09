@@ -348,6 +348,404 @@ button:hover {
 
 <!-- FIRST LOGIN PAGE -->
 
+<!-- BIRTHDAY COUNTDOWN PAGE START -->
+
+<style>
+#countdownPage {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: url("birthday-bg.png") center center / cover no-repeat;
+  overflow-y: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: Georgia, serif;
+  color: white;
+}
+
+#countdownPage * {
+  box-sizing: border-box;
+}
+
+.countdown-content {
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+  margin: auto;
+  padding-top: 130px;
+  padding-bottom: 30px;
+}
+
+.countdown-box {
+  padding: 22px 12px;
+  border: 1px solid #ffc4df;
+  border-radius: 25px;
+  background: rgba(45, 15, 55, 0.35);
+  backdrop-filter: blur(9px);
+  box-shadow: 0 0 25px #ff8cc055;
+}
+
+.countdown-heading {
+  font-size: clamp(18px, 4vw, 29px);
+  color: #ffe3f2;
+  margin-bottom: 20px;
+  text-shadow: 0 0 12px #ff5fa7;
+}
+
+.countdown-numbers {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.countdown-item {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 4px;
+  border-radius: 17px;
+  background: rgba(255, 195, 225, 0.22);
+  border: 1px solid #ffc8e5;
+}
+
+.countdown-item strong {
+  display: block;
+  font-family: Arial, sans-serif;
+  font-size: clamp(23px, 6vw, 43px);
+}
+
+.countdown-item span {
+  font-size: clamp(10px, 2.5vw, 16px);
+}
+
+.riddle-box {
+  margin-top: 25px;
+  padding: 22px 18px;
+  border-radius: 25px;
+  background: rgba(255, 212, 226, 0.86);
+  color: #4c193a;
+  box-shadow: 0 0 25px #ffb1d455;
+}
+
+.riddle-box h2 {
+  font-size: 26px;
+  margin: 0 0 15px;
+}
+
+#dailyQuestion,
+#dailyAnswer {
+  white-space: pre-line;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+#dailyAnswer {
+  margin-top: 18px;
+  padding: 15px;
+  background: rgba(255,255,255,0.55);
+  border-radius: 18px;
+}
+
+#answerButton {
+  margin-top: 18px;
+  padding: 12px 32px;
+  border-radius: 30px;
+  border: 1px solid white;
+  background: #a33d71;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+#tomorrowMessage {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #642449;
+}
+
+@media (max-width: 600px) {
+  .countdown-content {
+    padding-top: 100px;
+  }
+
+  .riddle-box {
+    padding: 18px 12px;
+  }
+
+  #dailyQuestion,
+  #dailyAnswer {
+    font-size: 15px;
+  }
+}
+</style>
+
+<div id="countdownPage">
+  <div class="countdown-content">
+
+    <div class="countdown-box">
+      <div class="countdown-heading">
+        Time Left Until Your Special Day ♡
+      </div>
+
+      <div class="countdown-numbers">
+        <div class="countdown-item">
+          <strong id="countDays">00</strong>
+          <span>Days</span>
+        </div>
+
+        <div class="countdown-item">
+          <strong id="countHours">00</strong>
+          <span>Hours</span>
+        </div>
+
+        <div class="countdown-item">
+          <strong id="countMinutes">00</strong>
+          <span>Minutes</span>
+        </div>
+
+        <div class="countdown-item">
+          <strong id="countSeconds">00</strong>
+          <span>Seconds</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="riddle-box">
+      <h2>💌 Today's Riddle ♡</h2>
+
+      <div id="dailyQuestion"></div>
+
+      <button id="answerButton" onclick="showDailyAnswer()">
+        Answer ♡
+      </button>
+
+      <div id="dailyAnswer" style="display:none;"></div>
+
+      <div id="tomorrowMessage">
+        💕 Every day, a new little surprise!
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+const birthdayTarget = new Date("2027-01-06T00:00:00+05:30");
+
+const birthdayRiddles = [
+  {
+    question: `Hey Thangapulla! 😘❤️
+
+Un Birthday vara innum neraya naal irukku...
+
+Aana unna vida adhigama oruthan un Birthday-ku wait pannitu irukkan! 😂💕
+
+Daily calendar paathu date ennittu, surprise kudukkanumnu thookathaiye tholachittan! 🤣
+
+Andha paithiyakaran yaarunu theriyuma di? 😜❤️`,
+
+    answer: `Adhu naan thaan di loosu! 😂💋
+
+Un oru smile-kaaga ivlo velai paakuren... enakke enna paatha paavama irukku! 🤣❤️
+
+Romba yosikkadha di! Un kutty moolaikku overheat aagidum! 🧠🔥😂
+
+Naalaikku marakkama vandhu paaru... unakkaaga innoru surprise kaathukittu irukku! 🎁😘
+
+Enna surprise-nu ippo ketkaadha... enakke innum enna pannalaamnu theriyala! 🤣💕
+
+Seri po po... naalaikku vaa! Innaikku kadai close! 😂❤️`
+  },
+  {
+  question: `Hey en kutty rowdy! 😘❤️
+
+Unna paathona en heart yen fast-ah adikkudhu theriyuma? 😂💕
+
+Nee avlo alaaga irukkurakuranaala mattum illa di...
+
+Nee eppo sanda poda poriyonu bayathula thaan! 🤣🤣`,
+
+  answer: `Aana enakku romba pudicha rowdy neethaan di! 😘❤️
+
+Nee sanda pottaalum cute-ah irukka... aana naan thiruppi pesinaa enakku thaan danger! 🚨😂
+
+Seri seri, romba sirikkaadha... phone screen vedichida pogudhu! 🤣💕
+
+Naalaikku marakkama vandhu paaru di... unakkaaga innoru surprise waiting! 🎁❤️
+
+Innaikku kadai close! Poitu naalaikku vare! 😂💋`
+},
+
+{
+  question: `Hey en chella kutty pisasu! 😈😘❤️
+
+Unakku oru chinna question di! 😂💕
+
+Naan unakku oru naal full-ah message pannalaina enna aagum theriyuma? 🤔
+
+Nee enna miss pannuva nu ninaikkiriya? 🤭❤️`,
+
+  answer: `Adei loosu! Naan message pannalaina en phone-ku thaan aabathu! 🤣📱
+
+“Enga pona? Yaar kooda pesura? Enna panra?” nu CBI investigation start panniduva! 🕵️‍♀️😂
+
+Google-kke theriyadha information ellam nee kandupidichiduva di! 🤣💕
+
+Aana un kitta maattikkiradhum enakku pudikkum di! 😘❤️
+
+Seri seri, innaikku investigation mudinjudhu! 😂
+
+Naalaikku marakkama vandhu paaru... unakkaaga innoru funny surprise kaathukittu irukku! 🎁💗
+
+Ippo po di POLICE  madam! Naalaikku next case open pannalaam! 🤣💋`
+},
+
+{
+  question: `Hey en chella thangapulla! 😘❤️
+
+Unkitta oru chinna doubt di! 🤔😂
+
+Naan enna kettaalum nee “Un ishtam, un ishtam” nu solluva...
+
+Aana naan en ishtathukku edhaavadhu panna pona odane sanda varudhu! 🤣💕
+
+Appo “Un ishtam” nu solradhukku enna artham di? 😜❤️`,
+
+  answer: `Adei loosu! 😂❤️
+
+“Un ishtam” nu sonna, un ishtathukku pannalaamnu artham illa da! 🤣
+
+oo ishtathukku nee onnu panna kudathunu artham! 👑😂💕
+
+Naan “Un ishtam” nu sonna nee yosikkanum...
+
+Naan “Onnum illa” nu sonna nee bayapadanum! 🚨🤣
+
+Idhu Love illa di... Un Ishtam Constitution! 📜😂❤️
+
+Aana enna panna... indha kutty dictator-ah enakku romba pudichirukku! 😘💋
+
+Naalaikku marakkama vandhu paaru... innoru funny surprise kaathukittu irukku! 🎁💕
+
+Seri po di Madam! Un permission illaama innaikku kadaiya close panna kooda bayama irukku! 🤣❤️`
+},
+
+{
+  question: `Hey en chella thangapulla! 😘❤️
+
+Unkitta oru mukkiyamaana kelvi di! 🤔😂
+
+Naan unakku “Saaptiya di?” nu ketta, nee “Hmm” nu solluva...
+
+“Enna saapta?” nu ketta, “Saapadu” nu solluva! 🤣🍚
+
+“Enna saapadu?” nu ketta, “Unakku edhukku?” nu kekkura! 😂💕
+
+Appo naan epdi di un mela akkarai kaatturadhu? 😭🤣`,
+
+  answer: `Adei en chella loosu! 😂❤️
+
+Unkitta oru answer vaanguradhukku naan UPSC exam-e ezhudhiduven pola! 📚🤣
+
+Google-la search panna kooda answer kidaikkum...
+
+Aana unkitta ketta “Hmm”, “Seri”, “Onnum illa” mattum thaan kidaikkudhu! 🤣💕
+
+Aana andha chinna “Hmm” kooda enakku romba special thaan di! 🥹❤️
+
+Seri seri, romba sirikkaadha... unakku pasikkum! 😂🍫
+
+Naalaikku marakkama vandhu paaru... unakkaaga innoru funny surprise kaathukittu irukku! 🎁💕
+
+Ippo po di! Saapadu saaptuttu vaa... illana naan thirumba “Saaptiya?” nu ketpen! 🤣😘❤️`
+}
+
+];
+
+function getIndiaDateKey() {
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Kolkata",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit"
+  }).format(new Date());
+}
+
+let lastRiddleDate = "";
+
+function loadDailyRiddle() {
+  const today = getIndiaDateKey();
+
+  if (today === lastRiddleDate) return;
+  lastRiddleDate = today;
+
+  const firstDay = Date.UTC(2026, 11, 9);
+  const parts = today.split("-").map(Number);
+  const currentDay = Date.UTC(parts[0], parts[1] - 1, parts[2]);
+ const dayIndex = Math.floor((currentDay - firstDay) / 86400000);
+
+  const riddle = birthdayRiddles[dayIndex];
+
+  document.getElementById("dailyQuestion").textContent =
+    riddle
+      ? riddle.question
+      : "Hey Thangapulla! 😘❤️ Innaikku unakkaaga oru pudhu surprise ready aagittu irukku! 😂💕";
+
+  document.getElementById("dailyAnswer").textContent =
+    riddle
+      ? riddle.answer
+      : "Romba yosikkadha di! 😂 Naalaikku marakkama vandhu paaru! 🎁❤️";
+
+  document.getElementById("dailyAnswer").style.display = "none";
+  document.getElementById("answerButton").style.display = "inline-block";
+}
+
+function showDailyAnswer() {
+  const answer = document.getElementById("dailyAnswer");
+  const button = document.getElementById("answerButton");
+
+  answer.style.display = "block";
+  button.style.display = "none";
+}
+
+function updateBirthdayCountdown() {
+  const remaining = birthdayTarget.getTime() - Date.now();
+
+  if (remaining <= 0) {
+    document.getElementById("countdownPage").style.display = "none";
+    return;
+  }
+
+  const days = Math.floor(remaining / 86400000);
+  const hours = Math.floor((remaining % 86400000) / 3600000);
+  const minutes = Math.floor((remaining % 3600000) / 60000);
+  const seconds = Math.floor((remaining % 60000) / 1000);
+
+  document.getElementById("countDays").textContent =
+    String(days).padStart(2, "0");
+
+  document.getElementById("countHours").textContent =
+    String(hours).padStart(2, "0");
+
+  document.getElementById("countMinutes").textContent =
+    String(minutes).padStart(2, "0");
+
+  document.getElementById("countSeconds").textContent =
+    String(seconds).padStart(2, "0");
+
+  loadDailyRiddle();
+}
+
+loadDailyRiddle();
+updateBirthdayCountdown();
+setInterval(updateBirthdayCountdown, 1000);
+</script>
+
+<!-- BIRTHDAY COUNTDOWN PAGE END -->
+
+
 <div id="page1"
      style="width:95%; max-width:850px; margin:auto;">
 
