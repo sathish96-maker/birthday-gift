@@ -423,10 +423,11 @@ padding-top: 200px;
 
 .riddle-box {
   margin-top: 25px;
-  padding: 22px 18px;
+ padding: 15px 12px;
   border-radius: 25px;
-  background: rgba(255, 212, 226, 0.86);
-  color: #4c193a;
+background: url("old-paper.png") center center / 100% 100% no-repeat;
+border: 2px solid #a87546;
+color: #43230f;
   box-shadow: 0 0 25px #ffb1d455;
 }
 
@@ -437,15 +438,15 @@ padding-top: 200px;
 
 #dailyQuestion,
 #dailyAnswer {
-  white-space: pre-line;
-  line-height: 1.8;
-  font-size: 17px;
+    white-space: pre-line;
+    line-height: 1.4;
+    font-size: 14px;
+    color: #241006;
 }
-
 #dailyAnswer {
   margin-top: 18px;
-  padding: 15px;
-  background: rgba(255,255,255,0.55);
+ padding: 0;
+background: transparent;
   border-radius: 18px;
 }
 
@@ -479,6 +480,150 @@ padding-top: 200px;
   #dailyAnswer {
     font-size: 15px;
   }
+}
+
+/* MOBILE BIRTHDAY DESIGN */
+@media (max-width: 600px) {
+
+  #countdownPage {
+    background: #35184e url("birthday-bg.png")
+      center top / 100% auto no-repeat !important;
+
+    align-items: flex-start !important;
+    justify-content: center !important;
+    padding: 10px !important;
+  }
+
+  #countdownPage .countdown-content {
+    padding-top: 230px !important;
+    padding-bottom: 30px !important;
+    width: 100% !important;
+  }
+
+  #countdownPage .countdown-box {
+    width: 100% !important;
+    padding: 12px 8px !important;
+    margin-bottom: 20px !important;
+  }
+
+  #countdownPage .riddle-box {
+   background: url("letter-paper.png")
+  center center / 100% 100% no-repeat !important;
+    
+
+    color: #43230f !important;
+    width: 100% !important;
+    padding: 48px 28px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 8px 25px #0005 !important;
+    font-size: 14px !important;
+    line-height: 1.45 !important;
+  }
+
+  #countdownPage .riddle-box h2 {
+    font-size: 22px !important;
+    color: #512710 !important;
+  }
+
+  #countdownPage .riddle-box p,
+  #countdownPage #dailyQuestion,
+  #countdownPage #dailyAnswer {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+    color: #43230f !important;
+    white-space: pre-line;
+  }
+}
+/* PAPER LETTER FINAL FIX */
+#countdownPage .riddle-box {
+  padding: 45px 65px 110px !important;
+    box-sizing: border-box !important;
+    color: #170900 !important;
+    background-size: 100% 100% !important;
+min-height: 0 !important;
+}
+
+#countdownPage .riddle-box h2 {
+    color: #170900 !important;
+    font-size: 24px !important;
+}
+
+#countdownPage #dailyQuestion,
+#countdownPage #dailyAnswer {
+    color: #170900 !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    line-height: 1.5 !important;
+    white-space: pre-line !important;
+    overflow-wrap: anywhere !important;
+}
+
+#countdownPage #dailyAnswer {
+    background: transparent !important;
+    padding: 0 !important;
+    margin-top: 18px !important;
+    box-shadow: none !important;
+}
+
+@media (max-width: 600px) {
+    #countdownPage .riddle-box {
+        padding: 45px 35px 55px !important;
+    }
+
+    #countdownPage #dailyQuestion,
+    #countdownPage #dailyAnswer {
+        font-size: 12px !important;
+        line-height: 1.45 !important;
+    }
+
+    #countdownPage .riddle-box h2 {
+        font-size: 20px !important;
+    }
+}
+#countdownPage #tomorrowMessage {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    text-align: center !important;
+    margin-top: 35px !important;
+    padding: 12px 8px !important;
+    text-shadow: 0 2px 6px #000000,
+                 0 0 12px #ff4da6 !important;
+}
+/* MOBILE SCREEN FINAL ADJUSTMENT */
+@media (max-width: 600px) {
+
+    #countdownPage .countdown-content {
+        padding-top: 220px !important;
+        padding-bottom: 30px !important;
+    }
+
+    #countdownPage .countdown-box {
+        padding: 12px 8px !important;
+        margin-bottom: 15px !important;
+    }
+
+    #countdownPage .riddle-box {
+        width: 100% !important;
+        padding: 40px 35px 85px !important;
+        background-size: 100% 100% !important;
+    }
+
+    #countdownPage .riddle-box h2 {
+        font-size: 19px !important;
+    }
+
+    #countdownPage #dailyQuestion,
+    #countdownPage #dailyAnswer {
+        font-size: 12px !important;
+        line-height: 1.4 !important;
+        font-weight: 600 !important;
+    }
+
+    #countdownPage #answerButton {
+        font-size: 14px !important;
+        padding: 10px 12px !important;
+    }
 }
 </style>
 
