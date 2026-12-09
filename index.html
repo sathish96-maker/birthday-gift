@@ -1,0 +1,1434 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>🧸 Special Gift For U Thangapulla</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22%3E%3Ctext%20y=%22.9em%22%20font-size=%2290%22%3E%F0%9F%A7%B8%3C/text%3E%3C/svg%3E">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(
+        circle at bottom,
+        #c2185b,
+        #50051e,
+        #170009
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    color: white;
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.card {
+    width: 100%;
+    max-width: 400px;
+    padding: 35px 25px;
+    text-align: center;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid #ff8eb5;
+    border-radius: 30px;
+    box-shadow: 0 0 35px #ff408155;
+    backdrop-filter: blur(10px);
+    position: relative;
+    z-index: 2;
+    animation: appear 0.7s ease;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.step {
+    color: #ffc1d6;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.big-heart {
+    font-size: 65px;
+    animation: heartbeat 1.5s infinite;
+}
+
+h1 {
+    font-size: 32px;
+    color: #ffd1e1;
+    margin: 20px 0;
+    text-shadow: 0 0 15px #ff4081;
+}
+
+p {
+    color: #ffd1e1;
+    line-height: 1.6;
+}
+
+input {
+    width: 100%;
+    padding: 16px;
+    margin-top: 25px;
+    border: 2px solid #ff8eb5;
+    border-radius: 30px;
+    background: #ffe0ec;
+    color: #80002e;
+    font-size: 18px;
+    text-align: center;
+    outline: none;
+}
+
+button {
+    width: 90%;
+    padding: 15px;
+    margin-top: 25px;
+    border: 2px solid white;
+    border-radius: 40px;
+    background: linear-gradient(
+        90deg, #ff4081, #c2185b
+    );
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff4081;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 40px #ff4081;
+}
+
+.decoration {
+    font-size: 60px;
+    margin-top: 30px;
+}
+
+.footer {
+    font-size: 14px;
+    margin-top: 15px;
+    font-style: italic;
+}
+
+.error {
+    color: #ffb6c1;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+/* Birthday Page */
+
+.birthday-page {
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    animation: appear 1s ease;
+}
+
+.cake {
+    font-size: 65px;
+    animation: heartbeat 2s infinite;
+}
+
+.birthday-title {
+    font-family: "Segoe Script", cursive;
+    font-size: clamp(34px, 7vw, 65px);
+    color: #fff0f5;
+    text-shadow:
+        0 0 10px #ff4081,
+        0 0 25px #ff4081,
+        0 0 40px #ff0066;
+}
+
+.love-message {
+    font-size: clamp(17px, 3vw, 25px);
+    font-style: italic;
+    color: #ffe4ec;
+    margin-bottom: 20px;
+}
+
+.photo-area {
+    position: relative;
+    width: 100%;
+    max-width: 550px;
+    margin: auto;
+}
+
+/* Neon Heart Photo Frame */
+
+.heart-frame {
+    width: 90%;
+    max-width: 430px;
+    margin: auto;
+    filter:
+        drop-shadow(0 0 8px #ff0066)
+        drop-shadow(0 0 18px #ff4081);
+    animation: photoGlow 2s infinite alternate;
+}
+
+.heart-frame svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.teddy {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    font-size: clamp(55px, 13vw, 115px);
+    animation: teddyMove 3s infinite;
+}
+
+.gift {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    font-size: clamp(55px, 13vw, 105px);
+    animation: teddyMove 2s infinite;
+}
+
+.roses {
+    font-size: 45px;
+    margin-top: 10px;
+}
+
+.surprise-text {
+    margin-top: 15px;
+    font-size: 22px;
+    font-style: italic;
+}
+
+.open-heart {
+    max-width: 400px;
+    font-size: 23px;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+/* Fairy Lights */
+
+.lights {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.bulb {
+    width: 12px;
+    height: 18px;
+    background: #ffda86;
+    border-radius: 50%;
+    box-shadow:
+        0 0 10px orange,
+        0 0 25px #ffcc66;
+    animation: blink 1.5s infinite alternate;
+}
+
+.bulb:nth-child(even) {
+    animation-delay: 0.7s;
+    margin-top: 20px;
+}
+
+/* Floating Hearts */
+
+.heart {
+    position: fixed;
+    bottom: -50px;
+    pointer-events: none;
+    animation: floating linear forwards;
+    z-index: 1;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes floating {
+    from {
+        transform: translateY(0);
+        opacity: 0.8;
+    }
+    to {
+        transform: translateY(-120vh);
+        opacity: 0;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes teddyMove {
+    0%, 100% {
+        transform: rotate(-5deg);
+    }
+    50% {
+        transform: rotate(5deg);
+    }
+}
+
+@keyframes photoGlow {
+    from {
+        filter: drop-shadow(0 0 8px #ff4081);
+    }
+    to {
+        filter: drop-shadow(0 0 25px #ff0066);
+    }
+}
+
+@keyframes blink {
+    from {
+        opacity: 0.4;
+    }
+    to {
+        opacity: 1;
+    }
+}
+.hidden {
+    display: none !important;
+}
+</style>
+<style>
+
+#page8 img,
+#page9 img {
+    width: 100%;
+    max-width: 1100px;
+    max-height: 85dvh;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+
+@media (max-width: 600px) {
+
+    #page8 img,
+    #page9 img {
+        width: 100%;
+        max-height: 80dvh;
+        object-fit: contain;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- FIRST LOGIN PAGE -->
+
+<div id="page1"
+     style="width:95%; max-width:850px; margin:auto;">
+
+    <div style="position:relative; width:100%;">
+
+        <img src="login1.png"
+             style="width:100%; display:block;
+             border-radius:20px;">
+
+        <input type="date" id="birthDate"
+               aria-label="Your birth date"
+               style="
+               position:absolute;
+               top:44.8%;
+               left:36%;
+               width:38%;
+               height:10%;
+               background:#e5b3cc;
+               color:#482038;
+               border:2px solid white;
+               border-radius:12px;
+               margin:0;
+               padding:0 5px;
+               box-sizing:border-box;
+               font-size:clamp(12px,2vw,20px);
+               text-align:center;">
+
+        <button onclick="checkBirthday()"
+                aria-label="Enter"
+                style="
+                position:absolute;
+                top:58%;
+                left:39.5%;
+                width:31%;
+                height:10%;
+                background:transparent;
+                border:none;
+                box-shadow:none;
+                margin:0;
+                padding:0;
+                cursor:pointer;">
+        </button>
+
+    </div>
+
+    <p class="error" id="error1"
+       style="
+       position:static;
+       color:#ffb6d9;
+       font-size:20px;
+       text-align:center;
+       margin-top:15px;">
+    </p>
+
+</div>
+<!-- SECOND LOGIN PAGE -->
+
+<div id="page2" class="hidden">
+
+    <div style="
+        position:relative;
+        width:95vw;
+        max-width:650px;
+        margin:auto;
+    ">
+
+        <img src="login2.png" style="
+            width:100%;
+            display:block;
+            border-radius:20px;
+        ">
+
+        <input type="text"
+            id="cuteName"
+            placeholder="Enter your cute name..."
+            autocomplete="off"
+            aria-label="Your cute name"
+            style="
+                position:absolute;
+top:44.5%;
+left:50.7%;
+transform:translateX(-50%);
+width:41%;
+height:9.5%;
+                margin:0;
+                padding:0 8px;
+                box-sizing:border-box;
+                background:#e8b4cd;
+                color:#48152e;
+                border:2px solid white;
+                border-radius:12px;
+                font-size:clamp(12px,2vw,18px);
+                text-align:center;
+            ">
+
+        <button onclick="checkName()"
+            aria-label="Unlock Surprise"
+            style="
+                position:absolute;
+                top:59%;
+                left:50%;
+                transform:translateX(-50%);
+                width:34%;
+                height:12%;
+                background:transparent;
+                border:none;
+                box-shadow:none;
+                margin:0;
+                cursor:pointer;
+            ">
+        </button>
+
+    </div>
+
+    <p id="error2" class="error"
+        style="
+            color:#ffb6d9;
+            text-align:center;
+            margin-top:15px;
+        ">
+    </p>
+
+</div>
+
+
+<!-- BIRTHDAY SURPRISE PAGE -->
+
+<div class="birthday-page hidden" id="page3">
+
+    <div style="
+        position: relative;
+        width: 100%;
+        max-width: 650px;
+        margin: auto;
+    ">
+
+        <img src="birthday.png"
+             alt="Happy Birthday Thangapulla"
+             style="
+                width: 100%;
+                height: auto;
+                display: block;
+                border-radius: 20px;
+                box-shadow: 0 0 35px #ff0066;
+             ">
+
+        <button
+            onclick="showPage(4)"
+            aria-label="Open My Heart"
+            style="
+                position: absolute;
+                left: 25%;
+                top: 85.5%;
+                width: 50%;
+                height: 9%;
+                margin: 0;
+                padding: 0;
+                background: transparent;
+                border: none;
+                box-shadow: none;
+                cursor: pointer;
+            ">
+        </button>
+
+    </div>
+
+</div>
+
+<!-- LOVE LETTER PAGE -->
+
+<div class="birthday-page hidden" id="page4">
+
+    <div style="
+        position: relative;
+        width: 100%;
+        max-width: 650px;
+        margin: auto;
+    ">
+
+        <img src="letter.png"
+             alt="Love Letter for Thangapulla"
+             style="
+                width: 100%;
+                height: auto;
+                display: block;
+                border-radius: 20px;
+                box-shadow: 0 0 35px #ff0066;
+             ">
+
+        <button
+          onclick="showPage(5)"
+            aria-label="Our Sweet Memories"
+            style="
+                position: absolute;
+                left: 16%;
+                top: 91%;
+                width: 68%;
+                height: 6%;
+                margin: 0;
+                padding: 0;
+                background: transparent;
+                border: none;
+                box-shadow: none;
+                cursor: pointer;
+                z-index: 10;
+            ">
+        </button>
+
+    </div>
+
+</div>
+<!-- FAIRY LIGHTS -->
+
+<div class="lights hidden" id="lights"></div>
+
+
+<script>
+
+const correctBirthday = "2009-01-06";
+const correctName = "thangapulla";
+
+
+// Change Pages
+
+function showPage(number) {
+
+    const nextPage = document.getElementById("page" + number);
+
+    if (!nextPage) return;
+
+    document.querySelectorAll('[id^="page"]').forEach(page => {
+        page.classList.add("hidden");
+    });
+
+    nextPage.classList.remove("hidden");
+
+    document.getElementById("lights")
+        .classList.toggle("hidden", number < 3);
+
+    window.scrollTo(0, 0);
+}
+
+// Birth Date Check
+
+function checkBirthday() {
+
+    const date =
+        document.getElementById("birthDate").value;
+
+    if (date === correctBirthday) {
+
+        document.getElementById("error1")
+            .textContent = "";
+
+        showPage(2);
+
+    } else {
+
+        document.getElementById("error1")
+            .textContent =
+            "Oops! Correct date sollu Thangapulla 🥺❤️";
+
+    }
+
+}
+
+
+// Cute Name Check
+
+function checkName() {
+
+    const name = document
+        .getElementById("cuteName")
+        .value
+        .toLowerCase()
+        .replace(/\s+/g, "");
+
+    if (name === correctName) {
+
+        document.getElementById("error2")
+            .textContent = "";
+
+        showPage(3);
+
+    } else {
+
+        document.getElementById("error2")
+            .textContent =
+            "Acho! Nalla yosichu sollu chellam 🥺❤️";
+
+    }
+
+}
+
+
+// Fairy Lights
+
+for (let i = 0; i < 18; i++) {
+
+    const bulb = document.createElement("div");
+
+    bulb.className = "bulb";
+
+    document.getElementById("lights")
+        .appendChild(bulb);
+
+}
+
+
+// Floating Hearts
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    const emojis = [
+        "❤️", "💗", "💕", "💖", "✨"
+    ];
+
+    heart.textContent =
+        emojis[Math.floor(Math.random() * emojis.length)];
+
+    heart.style.left =
+        Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        Math.random() * 25 + 12 + "px";
+
+    heart.style.animationDuration =
+        Math.random() * 5 + 5 + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 11000);
+
+}
+
+setInterval(createHeart, 450);
+
+</script>
+<style>
+#page5 {
+    width: 100%;
+    max-width: 950px;
+    padding: 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #fff0ed, #ffb6c9);
+    border-radius: 25px;
+    box-shadow: 0 0 35px #ff4081;
+    color: #a50039;
+}
+
+#page5.hidden {
+    display: none !important;
+}
+
+#page5 h1 {
+    font-size: clamp(25px, 5vw, 45px);
+    margin-bottom: 15px;
+}
+
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.memory-photo {
+    position: relative;
+    background: white;
+    padding: 8px 8px 25px;
+    box-shadow: 0 5px 15px #c2185b66;
+    border-radius: 5px;
+    animation: memoryGlow 2s infinite alternate;
+}
+
+.memory-photo::before {
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: 35%;
+    width: 30%;
+    height: 17px;
+    background: #ff79ad;
+    z-index: 1;
+}
+
+.memory-photo img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: contain;
+    display: block;
+    background: #fff0f5;
+}
+
+.memory-photo::after {
+    content: "♡";
+    position: absolute;
+    bottom: 0;
+    right: 10px;
+    color: #e91e63;
+    font-size: 25px;
+}
+
+@keyframes memoryGlow {
+    from { box-shadow: 0 0 5px #ff80ab; }
+    to { box-shadow: 0 0 18px #ff4081; }
+}
+
+@media (max-width: 600px) {
+    .memory-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    #page5 {
+        padding: 15px;
+    }
+}
+#page5 h1,
+#page5 h2 {
+    color: #a50045 !important;
+    text-shadow: none !important;
+}
+
+#page5 p {
+    color: #850035 !important;
+    font-weight: bold;
+    text-shadow: none !important;
+}
+#page5 {
+    background: url("memorybg.png") center center / 100% 100% no-repeat !important;
+    width: 100%;
+    max-width: 1200px;
+    padding: 6% 18% 8%;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 15px;
+}
+
+#page5 h1,
+#page5 h2 {
+    color: #a50035 !important;
+    text-shadow: none !important;
+}
+
+#page5 p {
+    color: #800025 !important;
+    text-shadow: none !important;
+}
+</style>
+
+<div id="page5" class="birthday-page hidden">
+
+    <h1>♡ Our Sweet Memories ♡</h1>
+
+    <p>Some of our special moments together... 💕</p>
+
+    <div class="memory-grid">
+
+        <div class="memory-photo">
+            <img src="memory1.jpg">
+        </div>
+
+        <div class="memory-photo">
+            <img src="memory2.jpg">
+        </div>
+
+        <div class="memory-photo">
+            <img src="memory3.jpg">
+        </div>
+
+        <div class="memory-photo">
+            <img src="memory4.jpg">
+        </div>
+
+        <div class="memory-photo">
+            <img src="memory5.jpg">
+        </div>
+
+        <div class="memory-photo">
+            <img src="memory6.jpg">
+        </div>
+
+    </div>
+
+   <button onclick="showPage(6)"></button>
+        🎁 A Small Surprise For You ❤️ →
+    </button>
+
+</div>
+
+<!-- GIFT SURPRISE PAGE -->
+
+<div id="page6" class="birthday-page hidden">
+
+    <div style="position:relative;
+                width:100%;
+                max-width:1100px;
+                margin:auto;">
+
+        <img src="gift.png"
+             style="width:100%;
+                    display:block;
+                    border-radius:15px;
+                    box-shadow:0 0 30px #ff0066;">
+<button id="ribbonDrag"
+aria-label="Pull the ribbon"
+style="
+position:absolute;
+top:28%;
+left:34%;
+width:32%;
+height:30%;
+background:transparent;
+border:none;
+box-shadow:none;
+cursor:grab;
+touch-action:none;
+z-index:20;
+margin:0;
+padding:0;
+">
+</button>
+
+<script>
+const ribbon = document.getElementById("ribbonDrag");
+let startX, startY;
+
+ribbon.onpointerdown = function(e) {
+    startX = e.clientX;
+    startY = e.clientY;
+    ribbon.setPointerCapture(e.pointerId);
+    ribbon.style.cursor = "grabbing";
+};
+
+ribbon.onpointerup = function(e) {
+    let distance = Math.hypot(
+        e.clientX - startX,
+        e.clientY - startY
+    );
+
+    ribbon.style.cursor = "grab";
+
+    if (distance > 35) {
+ document.getElementById("page6").classList.add("hidden");
+document.getElementById("page7").classList.remove("hidden");
+window.scrollTo(0, 0);
+    }
+};
+</script>
+    </div>
+
+</div>
+<!-- SURPRISE LETTER PAGE -->
+
+<div id="page7" class="birthday-page hidden">
+
+    <div style="position:relative;
+                width:100%;
+                max-width:1100px;
+                margin:auto;">
+
+        <img src="surpriseletter.png"
+             style="width:100%;
+                    display:block;
+                    border-radius:15px;
+                    box-shadow:0 0 30px #ff0066;">
+<button
+    onclick="
+        document.getElementById('page7').classList.add('hidden');
+        document.getElementById('page8').classList.remove('hidden');
+        window.scrollTo(0,0);
+    "
+    aria-label="One Last Surprise"
+    style="
+        position:absolute;
+        left:31%;
+        top:82%;
+        width:37%;
+        height:11%;
+        background:transparent;
+        border:none;
+        box-shadow:none;
+        margin:0;
+        padding:0;
+        cursor:pointer;
+        z-index:100;
+    ">
+</button>
+    </div>
+
+</div>
+
+<!-- FINAL KISS PAGE -->
+
+<style>
+/* DAIRY MILK CAKE DESIGN */
+.cake-scene {
+  width: 100%;
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 30px 12px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.cake-heading {
+  color: #ffb6e1;
+  font-size: clamp(22px, 5vw, 36px);
+  text-shadow: 0 0 15px #ff1493;
+  margin-bottom: 55px;
+  animation: cakeGlow 2s infinite alternate;
+}
+
+@keyframes cakeGlow {
+  from { text-shadow: 0 0 8px #ff1493; }
+  to { text-shadow: 0 0 28px #ff69b4; }
+}
+
+.cake-area {
+  position: relative;
+  width: min(90vw, 440px);
+  height: 360px;
+  margin: auto;
+}
+
+.birthday-cake {
+  position: absolute;
+ bottom: -155px;
+  left: 10%;
+  width: 80%;
+  height: 170px;
+  background: linear-gradient(
+    180deg,
+    #6b351c 0%,
+    #3b180e 45%,
+    #24100a 100%
+  );
+  border-radius: 50% 50% 18px 18px / 18% 18% 12px 12px;
+  box-shadow:
+    inset 0 -18px 20px #160804,
+    0 15px 25px #0009;
+  z-index: 2;
+}
+
+.cake-icing {
+  position: absolute;
+  top: -22px;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at 40% 30%,
+    #b8784b,
+    #713519 60%,
+    #3c180d
+  );
+  box-shadow: 0 7px 8px #1a0908;
+}
+
+.cake-message {
+  position: absolute;
+  top: 70px;
+  width: 100%;
+  color: #ffe4a3;
+  font-size: clamp(16px, 4vw, 22px);
+  font-weight: bold;
+  line-height: 1.5;
+  text-shadow: 0 2px 5px #000;
+}
+
+.cake-plate {
+  position: absolute;
+  bottom: 10px;
+  left: 5%;
+  width: 90%;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(
+    #ffffff,
+    #c9b7d6,
+    #7d668d
+  );
+  box-shadow: 0 12px 20px #0008;
+}
+
+.candles {
+  position: absolute;
+bottom: 190px;
+  left: 25%;
+  width: 50%;
+  display: flex;
+  justify-content: space-around;
+  z-index: 5;
+}
+
+.candle {
+  position: relative;
+  width: 17px;
+  height: 65px;
+  border-radius: 5px;
+  background: repeating-linear-gradient(
+    45deg,
+    #ff69b4 0 8px,
+    #ffffff 8px 16px
+  );
+  box-shadow: 0 0 8px #ff69b4;
+}
+
+.flame {
+  position: absolute;
+  bottom: 72px;
+  left: 2px;
+  width: 14px;
+  height: 25px;
+  border-radius: 50% 50% 50% 50%;
+  background: radial-gradient(
+    ellipse at bottom,
+    #ffffff 5%,
+    #ffff55 35%,
+    #ff9900 70%,
+    #ff4500 100%
+  );
+  box-shadow: 0 0 20px #ffae00;
+  animation: candleFlicker .4s infinite alternate;
+  transform-origin: bottom center;
+}
+
+@keyframes candleFlicker {
+  from { transform: rotate(-8deg) scale(.9); }
+  to { transform: rotate(8deg) scale(1.12); }
+}
+
+.cake-instruction {
+  color: white;
+  font-size: 20px;
+  margin-top: 15px;
+  text-shadow: 0 0 10px #ff69b4;
+}
+/* Chocolate cake slice */
+.birthday-cake {
+    position: relative;
+}
+
+.cake-slice {
+    position: absolute;
+    top: 12%;
+    right: 5%;
+    width: 30%;
+    height: 75%;
+    background: linear-gradient(
+        90deg,
+        #3b170e,
+        #7b3f25,
+        #2b100b
+    );
+    border-left: 3px solid #f0b47a;
+    border-radius: 8px 18px 15px 5px;
+    box-shadow: 4px 5px 12px #210900;
+    opacity: 0;
+    transform: translate(0, 0);
+    transition: transform 1.5s ease, opacity 0.6s ease;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.slice-icing {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 18%;
+    background: #a35b35;
+    border-radius: 50%;
+}
+
+.slice-chocolate {
+    position: absolute;
+    bottom: 10%;
+    left: 12%;
+    width: 75%;
+    height: 5px;
+    background: #c28b62;
+    box-shadow: 0 18px 0 #c28b62;
+}
+
+.birthday-cake.cake-cut .cake-slice {
+    opacity: 1;
+    transform: translate(75px, 35px) rotate(12deg);
+}
+</style>
+
+<style>
+.candles {
+  cursor: pointer;
+}
+
+.candles.blown .flame {
+  animation: none;
+  opacity: 0;
+}
+
+.smoke {
+  position: absolute;
+  bottom: 72px;
+  left: 4px;
+  width: 9px;
+  height: 25px;
+  border-radius: 50%;
+  background: rgba(230,230,230,0.65);
+  filter: blur(5px);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.candles.blown .smoke {
+  animation: cakeSmoke 2s ease-out forwards;
+}
+
+@keyframes cakeSmoke {
+  0% { opacity: 0; transform: translateY(0); }
+  20% { opacity: 0.8; }
+  100% { opacity: 0; transform: translateY(-85px); }
+}
+</style>
+
+<script>
+function blowCandles() {
+  const candles = document.querySelector("#page8 .candles");
+
+  if (!candles || candles.classList.contains("blown")) return;
+
+  candles.classList.add("blown");
+
+setTimeout(() => {
+  candles.style.transition = "opacity 0.7s ease";
+  candles.style.opacity = "0";
+
+  setTimeout(() => {
+    candles.style.visibility = "hidden";
+    const knife = document.getElementById("cakeKnife");
+
+if (knife) {
+    knife.style.display = "block";
+    knife.style.opacity = "0";
+    knife.style.transform = "translateX(100px) rotate(-30deg)";
+    knife.style.transition = "opacity 1s ease, transform 1s ease";
+
+    requestAnimationFrame(() => {
+        knife.style.opacity = "1";
+        knife.style.transform = "translateX(0) rotate(0deg)";
+    });
+}
+  }, 700);
+}, 2000);
+
+  const instruction =
+    document.querySelector("#page8 .cake-instruction");
+
+  if (instruction) {
+    instruction.textContent = "🎉 Make your wish come true! ❤️";
+  }
+}
+function cutCake() {
+    const knife = document.getElementById("cakeKnife");
+    const cake = document.querySelector("#page8 .birthday-cake");
+
+    if (!knife || !cake || knife.dataset.cutting === "yes") return;
+
+    knife.dataset.cutting = "yes";
+    knife.style.transition = "transform 1.5s ease-in-out";
+
+    // Knife cake-க்குள் இறங்கும்
+    knife.style.transform = "translate(-65px, 85px) rotate(-45deg)";
+
+    setTimeout(() => {
+        // Cake லேசாக அசையும்
+        cake.style.transition = "transform 0.8s ease";
+        cake.style.transform = "scale(0.98)";
+cake.classList.add("cake-cut");
+        // Knife வெளியே வரும்
+        knife.style.transform = "translate(90px, -30px) rotate(20deg)";
+    }, 1600);
+}
+</script>
+
+<!-- DAIRY MILK BIRTHDAY CAKE PAGE -->
+<div id="page8" class="birthday-page hidden">
+
+  <div class="cake-scene">
+    <h2 class="cake-heading"> Love U Thangapulla ❤️</h2>
+
+    <div class="cake-area">
+
+     
+<div class="candles" onclick="blowCandles()">
+  <div class="candle">
+    <span class="flame"></span>
+    <span class="smoke"></span>
+  </div>
+  <div class="candle">
+    <span class="flame"></span>
+    <span class="smoke"></span>
+  </div>
+  <div class="candle">
+    <span class="flame"></span>
+    <span class="smoke"></span>
+  </div>
+</div>
+
+
+      <div class="birthday-cake">
+        <div class="cake-icing"></div>
+        <div class="cake-message">
+          Happy Birthday<br>Thangapulla ❤️
+        </div>
+        <div id="cakeSlice" class="cake-slice">
+    <div class="slice-icing"></div>
+    <div class="slice-chocolate"></div>
+</div>
+      </div>
+
+      <div class="cake-plate"></div>
+
+
+<div id="cakeKnife"
+     style="
+       display:block;
+       position:absolute;
+       top:55%;
+       left:100%;
+       font-size:65px;
+       z-index:999;
+       cursor:grab;
+       user-select:none;
+       touch-action:none;
+       transform:rotate(-30deg);
+     ">🔪</div>
+
+<script>
+(function () {
+  const knife = document.getElementById("cakeKnife");
+  const cake = document.querySelector("#page8 .birthday-cake");
+
+  if (!knife || !cake) return;
+
+  let dragging = false;
+  let cutDone = false;
+  let offsetX = 0;
+  let offsetY = 0;
+  let startX = 0;
+  let startY = 0;
+
+  knife.addEventListener("pointerdown", function (e) {
+    if (cutDone) return;
+
+    dragging = true;
+    const rect = knife.getBoundingClientRect();
+
+    offsetX = e.clientX - rect.left;
+    offsetY = e.clientY - rect.top;
+    startX = e.clientX;
+    startY = e.clientY;
+
+    knife.setPointerCapture(e.pointerId);
+    knife.style.cursor = "grabbing";
+  });
+
+  knife.addEventListener("pointermove", function (e) {
+    if (!dragging) return;
+
+    const parent = knife.offsetParent;
+    const rect = parent.getBoundingClientRect();
+
+    knife.style.left = (e.clientX - rect.left - offsetX) + "px";
+    knife.style.top = (e.clientY - rect.top - offsetY) + "px";
+
+    const c = cake.getBoundingClientRect();
+    const k = knife.getBoundingClientRect();
+
+    const touching =
+      k.left < c.right &&
+      k.right > c.left &&
+      k.top < c.bottom &&
+      k.bottom > c.top;
+
+    const moved =
+      Math.hypot(e.clientX - startX, e.clientY - startY) > 35;
+
+    if (touching && moved && !cutDone) {
+      cutDone = true;
+      dragging = false;
+      if (typeof cutCake === "function") cutCake();
+    }
+  });
+
+  knife.addEventListener("pointerup", function () {
+    dragging = false;
+    knife.style.cursor = "grab";
+  });
+
+  knife.addEventListener("pointercancel", function () {
+    dragging = false;
+  });
+})();
+</script>
+
+
+    </div>
+
+    <p class="cake-instruction">🕯️ Blow the Candles ❤️</p>
+  </div>
+
+</div>
+
+
+<style>
+
+.flying-kiss {
+    position:fixed;
+    bottom:-60px;
+    z-index:9999;
+    pointer-events:none;
+    animation:kissFly 4s linear forwards;
+}
+
+@keyframes kissFly {
+    0% {
+        transform:translateY(0) scale(0.5);
+        opacity:1;
+    }
+
+    100% {
+        transform:translateY(-120vh) rotate(30deg);
+        opacity:0;
+    }
+}
+
+</style>
+
+<script>
+
+function kissRain(count) {
+
+    for(let i = 0; i < count; i++) {
+
+        const kiss = document.createElement("div");
+
+        kiss.className = "flying-kiss";
+
+        kiss.innerHTML = Math.random() > 0.5
+            ? "😘" : "💋";
+
+        kiss.style.left = Math.random() * 100 + "vw";
+
+        kiss.style.fontSize =
+            (Math.random() * 40 + 20) + "px";
+
+        kiss.style.animationDelay =
+            Math.random() * 2 + "s";
+
+        document.body.appendChild(kiss);
+
+        setTimeout(() => kiss.remove(), 6500);
+    }
+}
+
+setInterval(() => {
+
+    const page = document.getElementById("page9");
+
+    if (!page.classList.contains("hidden")) {
+        kissRain(8);
+    }
+
+}, 700);
+
+</script>
+</body>
+</html>
