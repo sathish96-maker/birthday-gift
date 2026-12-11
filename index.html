@@ -1748,7 +1748,7 @@ function loadDailyRiddle() {
   const firstDay = Date.UTC(2026, 11, 9);
   const parts = today.split("-").map(Number);
   const currentDay = Date.UTC(parts[0], parts[1] - 1, parts[2]);
- const dayIndex = Math.floor((currentDay - firstDay) / 86400000);
+ const dayIndex = 3;
 
   const riddle = birthdayRiddles[dayIndex];
 
@@ -2866,6 +2866,17 @@ cake.classList.add("cake-cut");
     width: fit-content !important;
     max-width: 90% !important;
 }
+
+/* BRIGHT WHITE RIDDLE LETTERS */
+#countdownPage .riddle-box h2,
+#countdownPage #dailyQuestion,
+#countdownPage #dailyAnswer {
+  color: #ffffff !important;
+  text-shadow:
+    0 2px 5px rgba(0, 0, 0, 0.9),
+    0 0 8px rgba(255, 255, 255, 0.35);
+}
+
 </style>
 
 <script>
@@ -2929,7 +2940,7 @@ if (indiaDate === "2026-12-11") {
         background = 'url("bg-day3.png") center -80px / 90% auto no-repeat, linear-gradient(135deg, #100825, #39164e, #12091f)';
     }
 
-  if (indiaDate === "2026-12-12") {
+ if (true) {
         background = 'url("bg-day4.png") center top / 100% auto no-repeat, linear-gradient(135deg, #100825, #39164e, #12091f)';
     }
 
