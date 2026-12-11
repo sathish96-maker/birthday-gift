@@ -1748,7 +1748,7 @@ function loadDailyRiddle() {
   const firstDay = Date.UTC(2026, 11, 9);
   const parts = today.split("-").map(Number);
   const currentDay = Date.UTC(parts[0], parts[1] - 1, parts[2]);
- const dayIndex = 3;
+ const dayIndex = Math.floor((currentDay - firstDay) / 86400000);
 
   const riddle = birthdayRiddles[dayIndex];
 
@@ -2939,8 +2939,7 @@ function updateDailyBackground() {
 if (indiaDate === "2026-12-11") {
         background = 'url("bg-day3.png") center -80px / 90% auto no-repeat, linear-gradient(135deg, #100825, #39164e, #12091f)';
     }
-
- if (true) {
+if (indiaDate === "2026-12-12") {
         background = 'url("bg-day4.png") center top / 100% auto no-repeat, linear-gradient(135deg, #100825, #39164e, #12091f)';
     }
 
