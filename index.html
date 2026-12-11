@@ -2943,6 +2943,30 @@ if (indiaDate === "2026-12-12") {
         background = 'url("bg-day4.png") center top / 100% auto no-repeat, linear-gradient(135deg, #100825, #39164e, #12091f)';
     }
 
+if (indiaDate === "2026-12-13") {
+  background = 'url("bg-day5.png") center top / 100% auto no-repeat, linear-gradient(135deg, #100825, #39164e, #12091f)';
+}
+
+if (indiaDate === "2026-12-14") {
+  background = 'url("bg-day6.png") center top / 100% auto no-repeat, linear-gradient(135deg, #100825, #39164e, #12091f)';
+}
+
+if (indiaDate === "2026-12-15") {
+  background = 'url("bg-day7.png") center top / 100% auto no-repeat, linear-gradient(135deg, #100825, #39164e, #12091f)';
+}
+if (indiaDate === "2026-12-16") {
+  background = 'url("bg-day8.png") center top / 100% auto no-repeat, linear-gradient(135deg, #071331, #123b70, #081127)';
+}
+if (indiaDate === "2026-12-17") {
+  background = 'url("bg-day9.png") center top / 100% auto no-repeat, linear-gradient(135deg, #f8f6ed, #dce8d4, #b7c9ad)';
+}
+if (indiaDate === "2026-12-18") {
+  background = 'url("bg-day10.png") center top / 100% auto no-repeat, linear-gradient(135deg, #100825, #39164e, #12091f)';
+}
+if (indiaDate === "2026-12-19") {
+  background = 'url("bg-day11.png") center top / 100% auto no-repeat, linear-gradient(135deg, #5a3521, #dba16f, #f7d9ad)';
+}
+
     countdownPage.style.setProperty(
         "background",
         background,
@@ -3048,6 +3072,41 @@ setInterval(updateDailyBackground, 30000);
   font-weight: bold;
   color: #ffe59e;
 }
+
+/* REMOVE OLD PAPER - SHOW RIDDLE TEXT ONLY */
+#countdownPage .riddle-box {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#countdownPage .riddle-box::before,
+#countdownPage .riddle-box::after {
+  content: none !important;
+  display: none !important;
+}
+
+#countdownPage .riddle-box h2,
+#countdownPage #dailyQuestion,
+#countdownPage #dailyAnswer {
+  color: white !important;
+  text-shadow: 0 2px 6px black, 0 0 12px #000;
+}
+
+/* EXTRA BRIGHT WHITE RIDDLE LETTERS */
+#countdownPage .riddle-box h2,
+#countdownPage #dailyQuestion,
+#countdownPage #dailyAnswer {
+  color: #ffffff !important;
+  font-weight: 800 !important;
+  text-shadow:
+    0 0 3px #ffffff,
+    0 0 8px rgba(255,255,255,0.9),
+    0 0 15px rgba(255,255,255,0.65),
+    0 2px 5px #000000,
+    0 3px 12px #000000 !important;
+}
+
 </style>
 
 <div id="cmlGame">
