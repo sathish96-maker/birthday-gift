@@ -663,6 +663,29 @@ min-height: 0 !important;
         font-size: 12px !important;
     }
 }
+
+/* LIGHT TRANSPARENT RIDDLE PAPER */
+#countdownPage .riddle-box {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  position: relative;
+  isolation: isolate;
+}
+
+#countdownPage .riddle-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("old-paper.png") center center / 100% 100% no-repeat !important;
+  opacity: 0.18 !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 25px;
+  z-index: -1;
+  pointer-events: none;
+}
+
 </style>
 
 <div id="countdownPage">
