@@ -2966,6 +2966,23 @@ if (indiaDate === "2026-12-18") {
 if (indiaDate === "2026-12-19") {
   background = 'url("bg-day11.png") center top / 100% auto no-repeat, linear-gradient(135deg, #5a3521, #dba16f, #f7d9ad)';
 }
+if (indiaDate === "2026-12-20") {
+    background = 'url("bg-day20.png") center top / 100% auto no-repeat, linear-gradient(135deg, #100825, #39164e, #12091f)';
+}
+
+if (indiaDate === "2026-12-22") {
+  background = 'url("bg-day14.png") center top / 100% auto no-repeat, linear-gradient(135deg, #101710, #31402c, #151a12)';
+}
+if (indiaDate === "2026-12-23") {
+  background = 'url("bg-day15.png") center top / 100% auto no-repeat, linear-gradient(135deg, #100825, #39164e, #12091f)';
+}
+if (indiaDate === "2026-12-23") {
+  background = 'url("bg-day15.png") center top / 100% auto no-repeat, linear-gradient(135deg, #100825, #39164e, #12091f)';
+}
+
+if (indiaDate === "2026-12-24") {
+  background = 'url("bg-day16.png") center top / 100% auto no-repeat, linear-gradient(135deg, #fce5ce, #e8ab91, #874a4d)';
+}
 
     countdownPage.style.setProperty(
         "background",
@@ -5722,6 +5739,408 @@ function moveEnemies() {
 <!-- END ENCHANTED FOREST ADVENTURE -->
 
 
+
+<!-- DECEMBER 30 - FIND MY LOVE TREASURE -->
+
+<style>
+/* Hide the previous December 30 forest game */
+#forestGame {
+  display: none !important;
+}
+
+#loveTreasureGame {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 99999999;
+  overflow-y: auto;
+  padding: 20px 12px 40px;
+  box-sizing: border-box;
+  background: linear-gradient(160deg, #180b31, #51205d, #ba567f);
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+#loveTreasureGame h1 {
+  color: #ffe58b;
+  font-size: 27px;
+  text-shadow: 0 0 15px #ff69b4;
+  margin: 14px 0;
+}
+
+#loveTreasureGame p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+#treasureBoard {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  width: min(95vw, 420px);
+  margin: 20px auto;
+  padding: 8px;
+  box-sizing: border-box;
+  background: #ffffff25;
+  border: 2px solid #ffd1ec;
+  border-radius: 16px;
+}
+
+.treasureTile {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  font-size: clamp(16px, 4.5vw, 28px);
+  cursor: pointer;
+  user-select: none;
+  background: #9bd7a0;
+}
+
+.treasureWall {
+  background: #355f42;
+}
+
+.treasurePlayer {
+  background: #ffb4dc;
+  box-shadow: 0 0 12px #fff;
+}
+
+.treasureControl {
+  background: #ff4f9a;
+  color: white;
+  border: 2px solid #ffd3e7;
+  border-radius: 15px;
+  font-size: 25px;
+  width: 66px;
+  height: 55px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+#treasureControls {
+  display: grid;
+  grid-template-columns: repeat(3, 66px);
+  gap: 8px;
+  justify-content: center;
+  margin: 15px auto;
+}
+
+#treasureResult {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 100000000;
+  background: linear-gradient(145deg, #3a1159, #a61d67);
+  color: white;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 25px;
+  text-align: center;
+}
+
+#treasureResult h1 {
+  color: #ffe681;
+  font-size: 32px;
+  line-height: 1.5;
+}
+
+#treasureRestart {
+  margin-top: 15px;
+  padding: 13px 24px;
+  background: #ffcb58;
+  border: 0;
+  border-radius: 30px;
+  color: #3c1541;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+</style>
+
+<div id="loveTreasureGame">
+  <h1>💎 Find My Love Treasure 💎</h1>
+
+  <p>
+    Hey My Thangapulla! 😘❤️
+    <br>
+    Unakkaga 5 Golden Keys ollichu vachirukken!
+    <br>
+    Ellathayum collect panni Treasure Box open pannu!
+  </p>
+
+  <h2 id="treasureKeyCount">🗝️ Keys: 0 / 5</h2>
+
+  <div id="treasureBoard"></div>
+
+  <p id="treasureMessage">
+    💕 Use the arrows to move!
+  </p>
+
+  <div id="treasureControls">
+    <span></span>
+    <button class="treasureControl" onclick="moveTreasure(-1,0)">⬆️</button>
+    <span></span>
+
+    <button class="treasureControl" onclick="moveTreasure(0,-1)">⬅️</button>
+    <button class="treasureControl" onclick="moveTreasure(1,0)">⬇️</button>
+    <button class="treasureControl" onclick="moveTreasure(0,1)">➡️</button>
+  </div>
+
+  <p>🌸 Collect 5 keys → Open the Gift 🎁</p>
+</div>
+
+<div id="treasureResult">
+ 
+<div id="treasureResult">
+
+  <div style="font-size:65px;">🎁💖🎉</div>
+
+  <h1 style="color:#ffe58b;">
+    Congratulations My Thangapulla! 👑❤️
+  </h1>
+
+  <p style="font-size:20px;line-height:1.9;">
+    Aiyooo! 😂❤️
+    <br><br>
+    Nee romba sanda podura di!
+    😤💕
+    <br><br>
+    Chinna chinna vishayathukkellam
+    en kitta sanda poduva!
+    🤭💗
+    <br><br>
+    Aana andha sanda kooda
+    enakku romba pudikkum di!
+    🥹❤️
+    <br><br>
+    Nee kovama irukkumbodhu
+    semma cute-ah iruppa!
+    😘💕
+    <br><br>
+    Un kooda sanda pottalum,
+    un kooda sirichalum,
+    <br>
+    enakku eppovum venum
+    NEE MATTUM DHAAN!
+    💖🥰
+    <br><br>
+    En life-la kidaicha
+    azhagana treasure nee dhaan!
+    💎❤️
+  </p>
+
+  <h1 style="
+    color:#fff1a6;
+    text-shadow:0 0 15px #ff69b4;
+    line-height:1.5;
+  ">
+    🎂 Advance Happy Birthday 🎂
+    <br>
+    My Thangapulla! 👑💖
+  </h1>
+
+  <p style="font-size:22px;">
+    I Love You So Much Di! 😘❤️💋
+  </p>
+
+  <button id="treasureRestart" onclick="restartTreasure()">
+    🔁 Play Again
+  </button>
+
+</div>
+
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  const TREASURE_TEST_MODE = true;
+  const TREASURE_DATE = "2026-12-30";
+  const SIZE = 7;
+
+  const walls = new Set([
+    3, 8, 10, 12, 17, 19,
+    22, 26, 29, 31, 33,
+    38, 43, 47
+  ]);
+
+  const keyLocations = [14, 16, 4, 32, 41];
+  const chestLocation = 48;
+
+  let player = 0;
+  let collected = new Set();
+  let started = false;
+  let finished = false;
+
+  function indiaDate() {
+    const parts = new Intl.DateTimeFormat("en-US", {
+      timeZone: "Asia/Kolkata",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).formatToParts(new Date());
+
+    const get = type =>
+      parts.find(p => p.type === type).value;
+
+    return `${get("year")}-${get("month")}-${get("day")}`;
+  }
+
+  function isGameDay() {
+    return TREASURE_TEST_MODE ||
+           indiaDate() === TREASURE_DATE;
+  }
+
+  function showTreasureGame() {
+    const game = document.getElementById("loveTreasureGame");
+
+    if (!game || !isGameDay()) return;
+
+    game.style.display = "block";
+
+    if (!started) {
+      started = true;
+      drawTreasure();
+    }
+  }
+
+  window.drawTreasure = function () {
+    const board = document.getElementById("treasureBoard");
+    board.innerHTML = "";
+
+    for (let i = 0; i < SIZE * SIZE; i++) {
+      const tile = document.createElement("div");
+      tile.className = "treasureTile";
+
+      if (walls.has(i)) {
+        tile.classList.add("treasureWall");
+        tile.textContent = "🌳";
+      } else if (i === player) {
+        tile.classList.add("treasurePlayer");
+        tile.textContent = "👸";
+      } else if (
+        keyLocations.includes(i) &&
+        !collected.has(i)
+      ) {
+        tile.textContent = "🗝️";
+      } else if (i === chestLocation) {
+        tile.textContent = "🎁";
+      } else {
+        tile.textContent = "🌸";
+      }
+
+      tile.addEventListener("click", () => {
+        const row = Math.floor(player / SIZE);
+        const col = player % SIZE;
+        const targetRow = Math.floor(i / SIZE);
+        const targetCol = i % SIZE;
+
+        const distance =
+          Math.abs(row - targetRow) +
+          Math.abs(col - targetCol);
+
+        if (distance === 1) {
+          window.moveTreasure(
+            targetRow - row,
+            targetCol - col
+          );
+        }
+      });
+
+      board.appendChild(tile);
+    }
+
+    document.getElementById("treasureKeyCount").textContent =
+      `🗝️ Keys: ${collected.size} / 5`;
+  };
+
+  window.moveTreasure = function (dr, dc) {
+    if (!started || finished || !isGameDay()) return;
+
+    const row = Math.floor(player / SIZE);
+    const col = player % SIZE;
+
+    const newRow = row + dr;
+    const newCol = col + dc;
+
+    if (
+      newRow < 0 || newRow >= SIZE ||
+      newCol < 0 || newCol >= SIZE
+    ) return;
+
+    const next = newRow * SIZE + newCol;
+
+    if (walls.has(next)) return;
+
+    if (next === chestLocation && collected.size < 5) {
+      document.getElementById("treasureMessage").textContent =
+        "🔒 Innum keys venum, Thangapulla! 💕";
+      return;
+    }
+
+    player = next;
+
+    if (
+      keyLocations.includes(player) &&
+      !collected.has(player)
+    ) {
+      collected.add(player);
+
+      document.getElementById("treasureMessage").textContent =
+        `😍 Super! ${collected.size} Golden Keys collected!`;
+    }
+
+    drawTreasure();
+
+    if (player === chestLocation && collected.size === 5) {
+      finished = true;
+
+      document.getElementById("treasureResult").style.display =
+        "flex";
+    }
+  };
+
+  window.restartTreasure = function () {
+    player = 0;
+    collected = new Set();
+    finished = false;
+
+    document.getElementById("treasureResult").style.display =
+      "none";
+
+    document.getElementById("treasureMessage").textContent =
+      "💕 Find all 5 Golden Keys!";
+
+    drawTreasure();
+  };
+
+  document.addEventListener("keydown", function (e) {
+    if (!isGameDay()) return;
+
+    const moves = {
+      ArrowUp: [-1, 0],
+      ArrowDown: [1, 0],
+      ArrowLeft: [0, -1],
+      ArrowRight: [0, 1]
+    };
+
+    if (moves[e.key]) {
+      e.preventDefault();
+      window.moveTreasure(...moves[e.key]);
+    }
+  });
+
+  showTreasureGame();
+  setInterval(showTreasureGame, 30000);
+})();
+</script>
+
+<!-- END FIND MY LOVE TREASURE -->
 
 
 </body>
