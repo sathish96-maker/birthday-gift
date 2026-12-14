@@ -5274,7 +5274,7 @@ Love you, en Thangapulla! ❤️`,
   function checkForestDate() {
   const show = indiaDate() === "2026-12-30";
 
-    game.style.display = show ? "block" : "none";
+    game.style.display = "none";
 
     if (!show && running) {
       running = false;
@@ -5859,6 +5859,19 @@ function moveEnemies() {
   font-weight: bold;
   cursor: pointer;
 }
+
+/* HIDE ALL GAMES TEMPORARILY */
+#loveTreasureGame,
+#treasureResult,
+#forestGame,
+#catchLoveGame,
+#loveJumpGame,
+#raceGame,
+#bubbleGame {
+  display: none !important;
+}
+</style>
+
 </style>
 
 <div id="loveTreasureGame">
